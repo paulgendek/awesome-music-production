@@ -1,5 +1,9 @@
 {
   "devDependencies": {
     "markdown-toc": "^1.2.0"
+  },
+  "overrides": {
+    "toml": "5.0.1",
+    "kind-of@6": "6.0.3"
   }
 }
